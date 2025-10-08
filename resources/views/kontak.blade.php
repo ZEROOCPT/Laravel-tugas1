@@ -3,8 +3,8 @@
 
   <h1>Kontak</h1>
   <ul>
-    <li>Email: <a href="mailto:reyhankunlah@gmail.com">reyhankunlah@gmail.com</a></li>
-    <li>WhatsApp: 0895-4267-28900</li>
+    <li>Email: <a >HereIsZero45@gmail.com</a></li>
+    <li>WhatsApp: 08113867373</li>
   </ul>
   <p><a href="/home" class="pNavigate">Kembali ke Home</a></p>
 </x-layout>
