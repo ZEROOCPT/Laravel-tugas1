@@ -19,7 +19,7 @@ class SubjectFactory extends Factory
     {
         return [
             'name' => fake()->unique()->randomElement(['MTK', 'Inggris', 'Bahasa Indonesia', 'Bahasa jawa', 'Bahasa jepang']),
-            'description' => fake()->sentence(),
+            'description' => fake()->name(),
             
         ];
     }
