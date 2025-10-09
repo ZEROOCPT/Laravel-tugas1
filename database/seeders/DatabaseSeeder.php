@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Teacher;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -17,7 +18,11 @@ class DatabaseSeeder extends Seeder
     
     public function run(): void
     {
+        
         Guardian::factory(15)->create();
         Classroom::factory(6)->hasStudents(2)->create();
+        Teacher::factory(5)->create();
+        
+       
     }
 }

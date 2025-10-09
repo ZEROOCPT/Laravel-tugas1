@@ -15,7 +15,8 @@
 <x-nav-link href="/student" :active="request()->is('student')">Students</x-nav-link>
 <x-nav-link href="/guardian" :active="request()->is('guardian')">Guardians</x-nav-link> 
 <x-nav-link href="/classroom" :active="request()->is('classroom')">classroom</x-nav-link>
-    <x-nav-link href="/classroom" :active="request()->is('classroom')">Teachers</x-nav-link>
+<x-nav-link href="/teacher" :active="request()->is('teacher')">Teacher</x-nav-link>
+<x-nav-link href="/subject" :active="request()->is('subject')">Subject</x-nav-link>
             </div>
           </div>
         </div>
@@ -41,7 +42,6 @@
                 <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
                 <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
                 <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
-                
               </el-menu>
             </el-dropdown>
           </div>
@@ -71,8 +71,9 @@
      <x-nav-link href="/student" :active="request()->is('student')">Students</x-nav-link> 
      <x-nav-link href="/guardian" :active="request()->is('guardian')">Guardians</x-nav-link> 
     <x-nav-link href="/classroom" :active="request()->is('classroom')">classroom</x-nav-link>
-    <x-nav-link href="/classroom" :active="request()->is('classroom')">Teachers</x-nav-link>
-    </div>
+    <x-nav-link href="/teacher" :active="request()->is('teacher')">Teacher</x-nav-link>
+        <x-nav-link href="/subject" :active="request()->is('subject')">Subject</x-nav-link>
+  </div>
       <div class="border-t border-white/10 pt-4 pb-3">
         <div class="flex items-center px-5">
           <div class="shrink-0">
